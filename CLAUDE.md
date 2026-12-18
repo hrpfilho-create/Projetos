@@ -48,6 +48,7 @@ como um coordenador de projetos/obras físico, e faz a ponte com as especialidad
 - `obras/<AAAA>_<cliente-ou-codigo>_<descricao>/` — uma pasta por obra, copiada de `obras/_MODELO_OBRA/`.
 - `templates/` — modelos de documentos (orçamento, diário, relatório, ata, medição).
 - `referencias/` — normas e bases de preço (não versionar PDFs protegidos por direito autoral).
+- `referencias/instrucoes_projeto_claude.md` — texto oficial para as instruções de Projetos do claude.ai; manter alinhado com este arquivo.
 
 ## Regras para orçamento
 - Sempre indicar **fonte, código, data-base e local** de cada composição (ex.: SINAPI 11/2026 SP, não desonerado).
