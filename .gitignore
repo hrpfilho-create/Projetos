@@ -1,0 +1,9 @@
+# Temporários do Office / CAD / SO
+~$*
+*.tmp
+*.bak
+*.dwl
+*.dwl2
+.DS_Store
+Thumbs.db
+desktop.ini
