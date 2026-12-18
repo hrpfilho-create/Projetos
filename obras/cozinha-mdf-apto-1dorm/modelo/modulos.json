@@ -1,0 +1,1038 @@
+{
+ "premissas": {
+  "L_PAREDE": 3.8,
+  "PE_DIREITO": 2.5,
+  "RODAPE": 0.1,
+  "H_INF": 0.77,
+  "TAMPO": 0.03,
+  "P_INF": 0.55,
+  "Z_AER": 1.55,
+  "H_AER": 0.7,
+  "P_AER": 0.33,
+  "PERDA": 0.2
+ },
+ "modulos": [
+  {
+   "id": "M1",
+   "nome": "Armário sob tanque",
+   "x": 0.0,
+   "w": 0.5,
+   "grupo": "inferior",
+   "obs": "Tanque de embutir inox ~40x40 no tampo. Sem fundo (acesso ao sifão/registro).",
+   "z": 0.1,
+   "h": 0.77,
+   "d": 0.55,
+   "mat": "MDF RU",
+   "frentes": [
+    {
+     "tipo": "porta",
+     "z": 0.0,
+     "h": 0.77,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "id": "M2",
+   "nome": "Nicho lava e seca (frontal)",
+   "x": 0.5,
+   "w": 0.62,
+   "grupo": "inferior",
+   "obs": "Vão livre 0,62 x 0,87 (sem rodapé). Só máquina de abertura frontal com até 0,85 de altura.",
+   "z": 0,
+   "h": 0.87,
+   "d": 0.55,
+   "nicho": true,
+   "frentes": []
+  },
+  {
+   "id": "M3",
+   "nome": "Gaveteiro 3 gavetas",
+   "x": 1.12,
+   "w": 0.38,
+   "grupo": "inferior",
+   "obs": "Talheres / panos / utensílios.",
+   "z": 0.1,
+   "h": 0.77,
+   "d": 0.55,
+   "mat": "MDF BP",
+   "frentes": [
+    {
+     "tipo": "gaveta",
+     "z": 0.0,
+     "h": 0.32,
+     "n": 1
+    },
+    {
+     "tipo": "gaveta",
+     "z": 0.32,
+     "h": 0.25,
+     "n": 1
+    },
+    {
+     "tipo": "gaveta",
+     "z": 0.57,
+     "h": 0.2,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "id": "M4",
+   "nome": "Armário sob cooktop",
+   "x": 1.5,
+   "w": 0.6,
+   "grupo": "inferior",
+   "obs": "Frente falsa fixa: espaço técnico do cooktop (gás/elétrica).",
+   "z": 0.1,
+   "h": 0.77,
+   "d": 0.55,
+   "mat": "MDF BP",
+   "frentes": [
+    {
+     "tipo": "porta2",
+     "z": 0.0,
+     "h": 0.65,
+     "n": 2
+    },
+    {
+     "tipo": "falsa",
+     "z": 0.65,
+     "h": 0.12,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "id": "M5",
+   "nome": "Armário sob pia",
+   "x": 2.1,
+   "w": 0.8,
+   "grupo": "inferior",
+   "obs": "Cuba inox ~50x40. Sem fundo e sem prateleira; base com proteção (manta alumínio).",
+   "z": 0.1,
+   "h": 0.77,
+   "d": 0.55,
+   "mat": "MDF RU",
+   "frentes": [
+    {
+     "tipo": "porta2",
+     "z": 0.0,
+     "h": 0.77,
+     "n": 2
+    }
+   ]
+  },
+  {
+   "id": "M6",
+   "nome": "Porta-temperos/tábuas",
+   "x": 2.9,
+   "w": 0.15,
+   "grupo": "inferior",
+   "obs": "Absorve a diferença da medição em loco.",
+   "z": 0.1,
+   "h": 0.77,
+   "d": 0.55,
+   "mat": "MDF BP",
+   "frentes": [
+    {
+     "tipo": "porta",
+     "z": 0.0,
+     "h": 0.77,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "id": "G",
+   "nome": "Vão geladeira",
+   "x": 3.05,
+   "w": 0.75,
+   "z": 0,
+   "h": 1.9,
+   "d": 0.6,
+   "grupo": "geladeira",
+   "obs": "Vão 0,75 x 1,90 (geladeira até ~0,70 x 1,85 + ventilação). Lateral de acabamento 18 mm até 2,25.",
+   "frentes": []
+  },
+  {
+   "id": "A1",
+   "nome": "Aéreo lavanderia",
+   "x": 0.0,
+   "w": 0.5,
+   "z": 1.55,
+   "h": 0.7,
+   "d": 0.33,
+   "grupo": "aereo",
+   "obs": "",
+   "frentes": [
+    {
+     "tipo": "porta",
+     "z": 0.0,
+     "h": 0.7,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "id": "A2",
+   "nome": "Aéreo c/ nicho micro-ondas",
+   "x": 0.5,
+   "w": 0.62,
+   "z": 1.55,
+   "h": 0.7,
+   "d": 0.33,
+   "grupo": "aereo",
+   "obs": "Nicho aberto 0,62 x 0,40. Conferir profundidade do micro (caixa 0,33).",
+   "frentes": [
+    {
+     "tipo": "nicho",
+     "z": 0.0,
+     "h": 0.4,
+     "n": 1
+    },
+    {
+     "tipo": "basc",
+     "z": 0.4,
+     "h": 0.3,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "id": "A3",
+   "nome": "Aéreo 1 porta",
+   "x": 1.12,
+   "w": 0.38,
+   "z": 1.55,
+   "h": 0.7,
+   "d": 0.33,
+   "grupo": "aereo",
+   "obs": "",
+   "frentes": [
+    {
+     "tipo": "porta",
+     "z": 0.0,
+     "h": 0.7,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "id": "A4",
+   "nome": "Aéreo c/ depurador",
+   "x": 1.5,
+   "w": 0.6,
+   "z": 1.55,
+   "h": 0.7,
+   "d": 0.33,
+   "grupo": "aereo",
+   "obs": "Depurador slim 60 cm embutido; base a 0,65 do cooktop (gás) ou conforme manual.",
+   "frentes": [
+    {
+     "tipo": "depurador",
+     "z": 0.0,
+     "h": 0.2,
+     "n": 1
+    },
+    {
+     "tipo": "basc",
+     "z": 0.2,
+     "h": 0.5,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "id": "A5",
+   "nome": "Aéreo 2 portas",
+   "x": 2.1,
+   "w": 0.95,
+   "z": 1.55,
+   "h": 0.7,
+   "d": 0.33,
+   "grupo": "aereo",
+   "obs": "",
+   "frentes": [
+    {
+     "tipo": "porta2",
+     "z": 0.0,
+     "h": 0.7,
+     "n": 2
+    }
+   ]
+  },
+  {
+   "id": "A6",
+   "nome": "Aéreo sobre geladeira",
+   "x": 3.05,
+   "w": 0.75,
+   "z": 1.9,
+   "h": 0.35,
+   "d": 0.33,
+   "grupo": "aereo",
+   "obs": "",
+   "frentes": [
+    {
+     "tipo": "basc",
+     "z": 0.0,
+     "h": 0.35,
+     "n": 1
+    }
+   ]
+  }
+ ],
+ "pecas": [
+  {
+   "modulo": "M1",
+   "peca": "Lateral",
+   "comp_mm": 770,
+   "larg_mm": 550,
+   "esp_mm": 15,
+   "material": "MDF RU branco",
+   "qtd": 2,
+   "fita_m": 1.54
+  },
+  {
+   "modulo": "M1",
+   "peca": "Base",
+   "comp_mm": 550,
+   "larg_mm": 470,
+   "esp_mm": 15,
+   "material": "MDF RU branco",
+   "qtd": 1,
+   "fita_m": 0.47
+  },
+  {
+   "modulo": "M1",
+   "peca": "Travessa superior",
+   "comp_mm": 470,
+   "larg_mm": 100,
+   "esp_mm": 15,
+   "material": "MDF RU branco",
+   "qtd": 2,
+   "fita_m": 0.94
+  },
+  {
+   "modulo": "M1",
+   "peca": "Porta",
+   "comp_mm": 767,
+   "larg_mm": 497,
+   "esp_mm": 18,
+   "material": "MDF BP cor",
+   "qtd": 1,
+   "fita_m": 2.53
+  },
+  {
+   "modulo": "M3",
+   "peca": "Lateral",
+   "comp_mm": 770,
+   "larg_mm": 550,
+   "esp_mm": 15,
+   "material": "MDF BP branco",
+   "qtd": 2,
+   "fita_m": 1.54
+  },
+  {
+   "modulo": "M3",
+   "peca": "Base",
+   "comp_mm": 550,
+   "larg_mm": 350,
+   "esp_mm": 15,
+   "material": "MDF BP branco",
+   "qtd": 1,
+   "fita_m": 0.35
+  },
+  {
+   "modulo": "M3",
+   "peca": "Travessa superior",
+   "comp_mm": 350,
+   "larg_mm": 100,
+   "esp_mm": 15,
+   "material": "MDF BP branco",
+   "qtd": 2,
+   "fita_m": 0.7
+  },
+  {
+   "modulo": "M3",
+   "peca": "Fundo",
+   "comp_mm": 760,
+   "larg_mm": 370,
+   "esp_mm": 6,
+   "material": "MDF BP branco",
+   "qtd": 1,
+   "fita_m": 0.0
+  },
+  {
+   "modulo": "M3",
+   "peca": "Frente gaveta",
+   "comp_mm": 377,
+   "larg_mm": 317,
+   "esp_mm": 18,
+   "material": "MDF BP cor",
+   "qtd": 1,
+   "fita_m": 1.39
+  },
+  {
+   "modulo": "M3",
+   "peca": "Gaveta lateral",
+   "comp_mm": 450,
+   "larg_mm": 260,
+   "esp_mm": 15,
+   "material": "MDF BP branco",
+   "qtd": 2,
+   "fita_m": 0.9
+  },
+  {
+   "modulo": "M3",
+   "peca": "Gaveta frente/fundo",
+   "comp_mm": 294,
+   "larg_mm": 260,
+   "esp_mm": 15,
+   "material": "MDF BP branco",
+   "qtd": 2,
+   "fita_m": 0.6
+  },
+  {
+   "modulo": "M3",
+   "peca": "Gaveta fundo",
+   "comp_mm": 450,
+   "larg_mm": 324,
+   "esp_mm": 6,
+   "material": "MDF BP branco",
+   "qtd": 1,
+   "fita_m": 0.0
+  },
+  {
+   "modulo": "M3",
+   "peca": "Frente gaveta",
+   "comp_mm": 377,
+   "larg_mm": 247,
+   "esp_mm": 18,
+   "material": "MDF BP cor",
+   "qtd": 1,
+   "fita_m": 1.25
+  },
+  {
+   "modulo": "M3",
+   "peca": "Gaveta lateral",
+   "comp_mm": 450,
+   "larg_mm": 190,
+   "esp_mm": 15,
+   "material": "MDF BP branco",
+   "qtd": 2,
+   "fita_m": 0.9
+  },
+  {
+   "modulo": "M3",
+   "peca": "Gaveta frente/fundo",
+   "comp_mm": 294,
+   "larg_mm": 190,
+   "esp_mm": 15,
+   "material": "MDF BP branco",
+   "qtd": 2,
+   "fita_m": 0.6
+  },
+  {
+   "modulo": "M3",
+   "peca": "Gaveta fundo",
+   "comp_mm": 450,
+   "larg_mm": 324,
+   "esp_mm": 6,
+   "material": "MDF BP branco",
+   "qtd": 1,
+   "fita_m": 0.0
+  },
+  {
+   "modulo": "M3",
+   "peca": "Frente gaveta",
+   "comp_mm": 377,
+   "larg_mm": 197,
+   "esp_mm": 18,
+   "material": "MDF BP cor",
+   "qtd": 1,
+   "fita_m": 1.15
+  },
+  {
+   "modulo": "M3",
+   "peca": "Gaveta lateral",
+   "comp_mm": 450,
+   "larg_mm": 140,
+   "esp_mm": 15,
+   "material": "MDF BP branco",
+   "qtd": 2,
+   "fita_m": 0.9
+  },
+  {
+   "modulo": "M3",
+   "peca": "Gaveta frente/fundo",
+   "comp_mm": 294,
+   "larg_mm": 140,
+   "esp_mm": 15,
+   "material": "MDF BP branco",
+   "qtd": 2,
+   "fita_m": 0.6
+  },
+  {
+   "modulo": "M3",
+   "peca": "Gaveta fundo",
+   "comp_mm": 450,
+   "larg_mm": 324,
+   "esp_mm": 6,
+   "material": "MDF BP branco",
+   "qtd": 1,
+   "fita_m": 0.0
+  },
+  {
+   "modulo": "M4",
+   "peca": "Lateral",
+   "comp_mm": 770,
+   "larg_mm": 550,
+   "esp_mm": 15,
+   "material": "MDF BP branco",
+   "qtd": 2,
+   "fita_m": 1.54
+  },
+  {
+   "modulo": "M4",
+   "peca": "Base",
+   "comp_mm": 570,
+   "larg_mm": 550,
+   "esp_mm": 15,
+   "material": "MDF BP branco",
+   "qtd": 1,
+   "fita_m": 0.57
+  },
+  {
+   "modulo": "M4",
+   "peca": "Travessa superior",
+   "comp_mm": 570,
+   "larg_mm": 100,
+   "esp_mm": 15,
+   "material": "MDF BP branco",
+   "qtd": 2,
+   "fita_m": 1.14
+  },
+  {
+   "modulo": "M4",
+   "peca": "Fundo",
+   "comp_mm": 760,
+   "larg_mm": 590,
+   "esp_mm": 6,
+   "material": "MDF BP branco",
+   "qtd": 1,
+   "fita_m": 0.0
+  },
+  {
+   "modulo": "M4",
+   "peca": "Prateleira",
+   "comp_mm": 568,
+   "larg_mm": 520,
+   "esp_mm": 15,
+   "material": "MDF BP branco",
+   "qtd": 1,
+   "fita_m": 0.57
+  },
+  {
+   "modulo": "M4",
+   "peca": "Porta",
+   "comp_mm": 647,
+   "larg_mm": 297,
+   "esp_mm": 18,
+   "material": "MDF BP cor",
+   "qtd": 2,
+   "fita_m": 3.78
+  },
+  {
+   "modulo": "M4",
+   "peca": "Frente falsa",
+   "comp_mm": 597,
+   "larg_mm": 117,
+   "esp_mm": 18,
+   "material": "MDF BP cor",
+   "qtd": 1,
+   "fita_m": 1.43
+  },
+  {
+   "modulo": "M5",
+   "peca": "Lateral",
+   "comp_mm": 770,
+   "larg_mm": 550,
+   "esp_mm": 15,
+   "material": "MDF RU branco",
+   "qtd": 2,
+   "fita_m": 1.54
+  },
+  {
+   "modulo": "M5",
+   "peca": "Base",
+   "comp_mm": 770,
+   "larg_mm": 550,
+   "esp_mm": 15,
+   "material": "MDF RU branco",
+   "qtd": 1,
+   "fita_m": 0.77
+  },
+  {
+   "modulo": "M5",
+   "peca": "Travessa superior",
+   "comp_mm": 770,
+   "larg_mm": 100,
+   "esp_mm": 15,
+   "material": "MDF RU branco",
+   "qtd": 2,
+   "fita_m": 1.54
+  },
+  {
+   "modulo": "M5",
+   "peca": "Porta",
+   "comp_mm": 767,
+   "larg_mm": 397,
+   "esp_mm": 18,
+   "material": "MDF BP cor",
+   "qtd": 2,
+   "fita_m": 4.66
+  },
+  {
+   "modulo": "M6",
+   "peca": "Lateral",
+   "comp_mm": 770,
+   "larg_mm": 550,
+   "esp_mm": 15,
+   "material": "MDF BP branco",
+   "qtd": 2,
+   "fita_m": 1.54
+  },
+  {
+   "modulo": "M6",
+   "peca": "Base",
+   "comp_mm": 550,
+   "larg_mm": 120,
+   "esp_mm": 15,
+   "material": "MDF BP branco",
+   "qtd": 1,
+   "fita_m": 0.12
+  },
+  {
+   "modulo": "M6",
+   "peca": "Travessa superior",
+   "comp_mm": 120,
+   "larg_mm": 100,
+   "esp_mm": 15,
+   "material": "MDF BP branco",
+   "qtd": 2,
+   "fita_m": 0.24
+  },
+  {
+   "modulo": "M6",
+   "peca": "Fundo",
+   "comp_mm": 760,
+   "larg_mm": 140,
+   "esp_mm": 6,
+   "material": "MDF BP branco",
+   "qtd": 1,
+   "fita_m": 0.0
+  },
+  {
+   "modulo": "M6",
+   "peca": "Prateleira",
+   "comp_mm": 520,
+   "larg_mm": 118,
+   "esp_mm": 15,
+   "material": "MDF BP branco",
+   "qtd": 2,
+   "fita_m": 0.24
+  },
+  {
+   "modulo": "M6",
+   "peca": "Porta",
+   "comp_mm": 767,
+   "larg_mm": 147,
+   "esp_mm": 18,
+   "material": "MDF BP cor",
+   "qtd": 1,
+   "fita_m": 1.83
+  },
+  {
+   "modulo": "G",
+   "peca": "Lateral de acabamento",
+   "comp_mm": 2250,
+   "larg_mm": 600,
+   "esp_mm": 18,
+   "material": "MDF BP cor",
+   "qtd": 1,
+   "fita_m": 2.85
+  },
+  {
+   "modulo": "A1",
+   "peca": "Lateral",
+   "comp_mm": 700,
+   "larg_mm": 330,
+   "esp_mm": 15,
+   "material": "MDF BP branco",
+   "qtd": 2,
+   "fita_m": 1.4
+  },
+  {
+   "modulo": "A1",
+   "peca": "Base",
+   "comp_mm": 470,
+   "larg_mm": 330,
+   "esp_mm": 15,
+   "material": "MDF BP branco",
+   "qtd": 1,
+   "fita_m": 0.47
+  },
+  {
+   "modulo": "A1",
+   "peca": "Tampo da caixa",
+   "comp_mm": 470,
+   "larg_mm": 330,
+   "esp_mm": 15,
+   "material": "MDF BP branco",
+   "qtd": 1,
+   "fita_m": 0.47
+  },
+  {
+   "modulo": "A1",
+   "peca": "Fundo",
+   "comp_mm": 690,
+   "larg_mm": 490,
+   "esp_mm": 6,
+   "material": "MDF BP branco",
+   "qtd": 1,
+   "fita_m": 0.0
+  },
+  {
+   "modulo": "A1",
+   "peca": "Prateleira",
+   "comp_mm": 468,
+   "larg_mm": 300,
+   "esp_mm": 15,
+   "material": "MDF BP branco",
+   "qtd": 1,
+   "fita_m": 0.47
+  },
+  {
+   "modulo": "A1",
+   "peca": "Porta",
+   "comp_mm": 697,
+   "larg_mm": 497,
+   "esp_mm": 18,
+   "material": "MDF BP cor",
+   "qtd": 1,
+   "fita_m": 2.39
+  },
+  {
+   "modulo": "A2",
+   "peca": "Lateral",
+   "comp_mm": 700,
+   "larg_mm": 330,
+   "esp_mm": 15,
+   "material": "MDF BP branco",
+   "qtd": 2,
+   "fita_m": 1.4
+  },
+  {
+   "modulo": "A2",
+   "peca": "Base",
+   "comp_mm": 590,
+   "larg_mm": 330,
+   "esp_mm": 15,
+   "material": "MDF BP branco",
+   "qtd": 1,
+   "fita_m": 0.59
+  },
+  {
+   "modulo": "A2",
+   "peca": "Tampo da caixa",
+   "comp_mm": 590,
+   "larg_mm": 330,
+   "esp_mm": 15,
+   "material": "MDF BP branco",
+   "qtd": 1,
+   "fita_m": 0.59
+  },
+  {
+   "modulo": "A2",
+   "peca": "Fundo",
+   "comp_mm": 690,
+   "larg_mm": 610,
+   "esp_mm": 6,
+   "material": "MDF BP branco",
+   "qtd": 1,
+   "fita_m": 0.0
+  },
+  {
+   "modulo": "A2",
+   "peca": "Porta basculante",
+   "comp_mm": 617,
+   "larg_mm": 297,
+   "esp_mm": 18,
+   "material": "MDF BP cor",
+   "qtd": 1,
+   "fita_m": 1.83
+  },
+  {
+   "modulo": "A3",
+   "peca": "Lateral",
+   "comp_mm": 700,
+   "larg_mm": 330,
+   "esp_mm": 15,
+   "material": "MDF BP branco",
+   "qtd": 2,
+   "fita_m": 1.4
+  },
+  {
+   "modulo": "A3",
+   "peca": "Base",
+   "comp_mm": 350,
+   "larg_mm": 330,
+   "esp_mm": 15,
+   "material": "MDF BP branco",
+   "qtd": 1,
+   "fita_m": 0.35
+  },
+  {
+   "modulo": "A3",
+   "peca": "Tampo da caixa",
+   "comp_mm": 350,
+   "larg_mm": 330,
+   "esp_mm": 15,
+   "material": "MDF BP branco",
+   "qtd": 1,
+   "fita_m": 0.35
+  },
+  {
+   "modulo": "A3",
+   "peca": "Fundo",
+   "comp_mm": 690,
+   "larg_mm": 370,
+   "esp_mm": 6,
+   "material": "MDF BP branco",
+   "qtd": 1,
+   "fita_m": 0.0
+  },
+  {
+   "modulo": "A3",
+   "peca": "Prateleira",
+   "comp_mm": 348,
+   "larg_mm": 300,
+   "esp_mm": 15,
+   "material": "MDF BP branco",
+   "qtd": 1,
+   "fita_m": 0.35
+  },
+  {
+   "modulo": "A3",
+   "peca": "Porta",
+   "comp_mm": 697,
+   "larg_mm": 377,
+   "esp_mm": 18,
+   "material": "MDF BP cor",
+   "qtd": 1,
+   "fita_m": 2.15
+  },
+  {
+   "modulo": "A4",
+   "peca": "Lateral",
+   "comp_mm": 700,
+   "larg_mm": 330,
+   "esp_mm": 15,
+   "material": "MDF BP branco",
+   "qtd": 2,
+   "fita_m": 1.4
+  },
+  {
+   "modulo": "A4",
+   "peca": "Base",
+   "comp_mm": 570,
+   "larg_mm": 330,
+   "esp_mm": 15,
+   "material": "MDF BP branco",
+   "qtd": 1,
+   "fita_m": 0.57
+  },
+  {
+   "modulo": "A4",
+   "peca": "Tampo da caixa",
+   "comp_mm": 570,
+   "larg_mm": 330,
+   "esp_mm": 15,
+   "material": "MDF BP branco",
+   "qtd": 1,
+   "fita_m": 0.57
+  },
+  {
+   "modulo": "A4",
+   "peca": "Fundo",
+   "comp_mm": 690,
+   "larg_mm": 590,
+   "esp_mm": 6,
+   "material": "MDF BP branco",
+   "qtd": 1,
+   "fita_m": 0.0
+  },
+  {
+   "modulo": "A4",
+   "peca": "Porta basculante",
+   "comp_mm": 597,
+   "larg_mm": 497,
+   "esp_mm": 18,
+   "material": "MDF BP cor",
+   "qtd": 1,
+   "fita_m": 2.19
+  },
+  {
+   "modulo": "A5",
+   "peca": "Lateral",
+   "comp_mm": 700,
+   "larg_mm": 330,
+   "esp_mm": 15,
+   "material": "MDF BP branco",
+   "qtd": 2,
+   "fita_m": 1.4
+  },
+  {
+   "modulo": "A5",
+   "peca": "Base",
+   "comp_mm": 920,
+   "larg_mm": 330,
+   "esp_mm": 15,
+   "material": "MDF BP branco",
+   "qtd": 1,
+   "fita_m": 0.92
+  },
+  {
+   "modulo": "A5",
+   "peca": "Tampo da caixa",
+   "comp_mm": 920,
+   "larg_mm": 330,
+   "esp_mm": 15,
+   "material": "MDF BP branco",
+   "qtd": 1,
+   "fita_m": 0.92
+  },
+  {
+   "modulo": "A5",
+   "peca": "Fundo",
+   "comp_mm": 940,
+   "larg_mm": 690,
+   "esp_mm": 6,
+   "material": "MDF BP branco",
+   "qtd": 1,
+   "fita_m": 0.0
+  },
+  {
+   "modulo": "A5",
+   "peca": "Prateleira",
+   "comp_mm": 918,
+   "larg_mm": 300,
+   "esp_mm": 15,
+   "material": "MDF BP branco",
+   "qtd": 1,
+   "fita_m": 0.92
+  },
+  {
+   "modulo": "A5",
+   "peca": "Porta",
+   "comp_mm": 697,
+   "larg_mm": 472,
+   "esp_mm": 18,
+   "material": "MDF BP cor",
+   "qtd": 2,
+   "fita_m": 4.68
+  },
+  {
+   "modulo": "A6",
+   "peca": "Lateral",
+   "comp_mm": 350,
+   "larg_mm": 330,
+   "esp_mm": 15,
+   "material": "MDF BP branco",
+   "qtd": 2,
+   "fita_m": 0.7
+  },
+  {
+   "modulo": "A6",
+   "peca": "Base",
+   "comp_mm": 720,
+   "larg_mm": 330,
+   "esp_mm": 15,
+   "material": "MDF BP branco",
+   "qtd": 1,
+   "fita_m": 0.72
+  },
+  {
+   "modulo": "A6",
+   "peca": "Tampo da caixa",
+   "comp_mm": 720,
+   "larg_mm": 330,
+   "esp_mm": 15,
+   "material": "MDF BP branco",
+   "qtd": 1,
+   "fita_m": 0.72
+  },
+  {
+   "modulo": "A6",
+   "peca": "Fundo",
+   "comp_mm": 740,
+   "larg_mm": 340,
+   "esp_mm": 6,
+   "material": "MDF BP branco",
+   "qtd": 1,
+   "fita_m": 0.0
+  },
+  {
+   "modulo": "A6",
+   "peca": "Porta basculante",
+   "comp_mm": 747,
+   "larg_mm": 347,
+   "esp_mm": 18,
+   "material": "MDF BP cor",
+   "qtd": 1,
+   "fita_m": 2.19
+  }
+ ],
+ "ferragens": {
+  "Pé regulável plástico": 20,
+  "Dobradiça 35 mm c/ amortecedor": 26,
+  "Puxador perfil alumínio (m)": 4.609999999999999,
+  "Corrediça telescópica 450 mm (par)": 3,
+  "Suporte de prateleira (pino)": 24,
+  "Rodapé PVC/alumínio h=10 cm (m)": 2.43,
+  "Clip de rodapé": 10,
+  "Suporte p/ armário aéreo (par)": 6,
+  "Pistão a gás 80N (basculante)": 3
+ },
+ "resumo": [
+  {
+   "material": "MDF RU branco 15 mm",
+   "area_liquida_m2": 2.62,
+   "area_c_perda_m2": 3.15,
+   "chapas_275x184": 1,
+   "fita_borda_m": 7.5
+  },
+  {
+   "material": "MDF BP cor 18 mm",
+   "area_liquida_m2": 5.2,
+   "area_c_perda_m2": 6.24,
+   "chapas_275x184": 2,
+   "fita_borda_m": 39.9
+  },
+  {
+   "material": "MDF BP branco 15 mm",
+   "area_liquida_m2": 10.07,
+   "area_c_perda_m2": 12.08,
+   "chapas_275x184": 3,
+   "fita_borda_m": 32.7
+  },
+  {
+   "material": "MDF BP branco 6 mm",
+   "area_liquida_m2": 3.6,
+   "area_c_perda_m2": 4.31,
+   "chapas_275x184": 1,
+   "fita_borda_m": 0.0
+  }
+ ]
+}

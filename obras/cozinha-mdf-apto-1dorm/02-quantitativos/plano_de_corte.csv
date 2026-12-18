@@ -1,0 +1,72 @@
+modulo;peca;comp_mm;larg_mm;esp_mm;material;qtd;fita_m
+M1;Lateral;770;550;15;MDF RU branco;2;1.54
+M1;Base;550;470;15;MDF RU branco;1;0.47
+M1;Travessa superior;470;100;15;MDF RU branco;2;0.94
+M1;Porta;767;497;18;MDF BP cor;1;2.53
+M3;Lateral;770;550;15;MDF BP branco;2;1.54
+M3;Base;550;350;15;MDF BP branco;1;0.35
+M3;Travessa superior;350;100;15;MDF BP branco;2;0.7
+M3;Fundo;760;370;6;MDF BP branco;1;0.0
+M3;Frente gaveta;377;317;18;MDF BP cor;1;1.39
+M3;Gaveta lateral;450;260;15;MDF BP branco;2;0.9
+M3;Gaveta frente/fundo;294;260;15;MDF BP branco;2;0.6
+M3;Gaveta fundo;450;324;6;MDF BP branco;1;0.0
+M3;Frente gaveta;377;247;18;MDF BP cor;1;1.25
+M3;Gaveta lateral;450;190;15;MDF BP branco;2;0.9
+M3;Gaveta frente/fundo;294;190;15;MDF BP branco;2;0.6
+M3;Gaveta fundo;450;324;6;MDF BP branco;1;0.0
+M3;Frente gaveta;377;197;18;MDF BP cor;1;1.15
+M3;Gaveta lateral;450;140;15;MDF BP branco;2;0.9
+M3;Gaveta frente/fundo;294;140;15;MDF BP branco;2;0.6
+M3;Gaveta fundo;450;324;6;MDF BP branco;1;0.0
+M4;Lateral;770;550;15;MDF BP branco;2;1.54
+M4;Base;570;550;15;MDF BP branco;1;0.57
+M4;Travessa superior;570;100;15;MDF BP branco;2;1.14
+M4;Fundo;760;590;6;MDF BP branco;1;0.0
+M4;Prateleira;568;520;15;MDF BP branco;1;0.57
+M4;Porta;647;297;18;MDF BP cor;2;3.78
+M4;Frente falsa;597;117;18;MDF BP cor;1;1.43
+M5;Lateral;770;550;15;MDF RU branco;2;1.54
+M5;Base;770;550;15;MDF RU branco;1;0.77
+M5;Travessa superior;770;100;15;MDF RU branco;2;1.54
+M5;Porta;767;397;18;MDF BP cor;2;4.66
+M6;Lateral;770;550;15;MDF BP branco;2;1.54
+M6;Base;550;120;15;MDF BP branco;1;0.12
+M6;Travessa superior;120;100;15;MDF BP branco;2;0.24
+M6;Fundo;760;140;6;MDF BP branco;1;0.0
+M6;Prateleira;520;118;15;MDF BP branco;2;0.24
+M6;Porta;767;147;18;MDF BP cor;1;1.83
+G;Lateral de acabamento;2250;600;18;MDF BP cor;1;2.85
+A1;Lateral;700;330;15;MDF BP branco;2;1.4
+A1;Base;470;330;15;MDF BP branco;1;0.47
+A1;Tampo da caixa;470;330;15;MDF BP branco;1;0.47
+A1;Fundo;690;490;6;MDF BP branco;1;0.0
+A1;Prateleira;468;300;15;MDF BP branco;1;0.47
+A1;Porta;697;497;18;MDF BP cor;1;2.39
+A2;Lateral;700;330;15;MDF BP branco;2;1.4
+A2;Base;590;330;15;MDF BP branco;1;0.59
+A2;Tampo da caixa;590;330;15;MDF BP branco;1;0.59
+A2;Fundo;690;610;6;MDF BP branco;1;0.0
+A2;Porta basculante;617;297;18;MDF BP cor;1;1.83
+A3;Lateral;700;330;15;MDF BP branco;2;1.4
+A3;Base;350;330;15;MDF BP branco;1;0.35
+A3;Tampo da caixa;350;330;15;MDF BP branco;1;0.35
+A3;Fundo;690;370;6;MDF BP branco;1;0.0
+A3;Prateleira;348;300;15;MDF BP branco;1;0.35
+A3;Porta;697;377;18;MDF BP cor;1;2.15
+A4;Lateral;700;330;15;MDF BP branco;2;1.4
+A4;Base;570;330;15;MDF BP branco;1;0.57
+A4;Tampo da caixa;570;330;15;MDF BP branco;1;0.57
+A4;Fundo;690;590;6;MDF BP branco;1;0.0
+A4;Porta basculante;597;497;18;MDF BP cor;1;2.19
+A5;Lateral;700;330;15;MDF BP branco;2;1.4
+A5;Base;920;330;15;MDF BP branco;1;0.92
+A5;Tampo da caixa;920;330;15;MDF BP branco;1;0.92
+A5;Fundo;940;690;6;MDF BP branco;1;0.0
+A5;Prateleira;918;300;15;MDF BP branco;1;0.92
+A5;Porta;697;472;18;MDF BP cor;2;4.68
+A6;Lateral;350;330;15;MDF BP branco;2;0.7
+A6;Base;720;330;15;MDF BP branco;1;0.72
+A6;Tampo da caixa;720;330;15;MDF BP branco;1;0.72
+A6;Fundo;740;340;6;MDF BP branco;1;0.0
+A6;Porta basculante;747;347;18;MDF BP cor;1;2.19
