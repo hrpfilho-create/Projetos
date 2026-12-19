@@ -19,6 +19,14 @@
 - Passeio em serpentina de ≈ 82 m, com 5,6% de inclinação média (acessível com acompanhante), organizando pomar → galinheiro → horta → tanque → oficina.
 - Pontos em aberto: oficina a ≈ 5,7 m da cozinha; ala íntima a 1,50 m da divisa; mandala circular ou canteiros em nível.
 
+## Versão 3 — casa compacta (`02-estudo/estudo-preliminar-v3-compacta.html`)
+
+- Pedido do cliente: reduzir custo. Casa de 12,4 × 6,6 m ≈ 82 m² fechados + 20 m² de varanda.
+- Implantada na diagonal do croqui (girada 20°): desnível sob a casa de 2,6 m contra 2,4 m na ortogonal, fachada da cozinha para nor-nordeste (Estimado).
+- Mantidos: quarto da idosa com porta balcão, banho acessível, 2 quartos, cozinha, jantar e estar integrados. Sem suíte; escritório vira bancada no estar; garagem e oficina adiadas.
+- Reserva de ampliação de ≈ 26 m² (escritório + suíte) na ponta oeste.
+- Decidir: a bancada atende a Luiza? Sem suíte é aceitável? Base de preço para orçar.
+
 ## Pendências
 
 1. Levantamento planialtimétrico cadastral (as curvas atuais vêm do Google Earth).
