@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Casa L.J. em Piracaia</title>
+<meta name="claude:search" content="Estudo preliminar de arquitetura para uma casa térrea em terreno de 1.000 m² em declive. Mostra implantação com curvas de nível, três partidos comparados, planta esquemática em H com tabela de áreas, corte, etapas de obra e alertas técnicos. Parece uma prancha de estudo de arquiteto em página web.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#16120f);--ink:light-dark(#221c17,#efe7dd);--mut:light-dark(#6b5f55,#b7aa9c);--band:#3b2a20;--acc:#e0a030;--clay:#b85c38;--line:light-dark(#e7dfd5,#3a3029);--card:light-dark(#faf7f3,#211b16);
+--soc:#f3d9a4;--int:#cfdfe9;--cui:#f1c6b3;--mol:#bfe3df;--ser:#ddd6cc;--circ:#f4efe6}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.08;margin:0 0 .5em}
+h1{font-size:clamp(32px,5vw,50px);font-weight:800}
+h2{font-size:clamp(24px,3vw,32px);font-weight:800}
+h3{font-size:19px;font-weight:600}
+p{margin:0 0 .9em;max-width:70ch}
+.band{padding-block:clamp(28px,4vw,60px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.top{background:var(--band);color:#f6eee4}
+.top p{color:#e6d8c8}
+.draft{display:inline-block;background:var(--acc);color:#2a1d10;font-weight:600;font-size:14px;padding:4px 10px;border-radius:4px;margin-bottom:14px}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:start}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:22px 0}
+.figs div{border-top:2px solid #6b5444;padding-top:8px}
+.figs b{display:block;font:800 clamp(24px,3vw,32px)/1.1 Archivo,sans-serif;color:#fff}
+.figs span{font-size:14px;color:#d9c9b8}
+.paper{background:#fff;border-radius:6px;padding:8px;overflow-x:auto}
+.dw{display:block;width:100%;height:auto;min-width:520px}
+.al{min-width:0}
+.nav{display:flex;gap:18px;overflow-x:auto;padding:12px max(5vw,16px);border-bottom:1px solid var(--line);font-size:15px;white-space:nowrap}
+.nav a{color:var(--ink);text-decoration:none;flex:none}.nav a:hover{color:var(--clay)}
+.alts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+@media(max-width:860px){.alts{grid-template-columns:minmax(0,1fr)}}
+.alt{background:var(--card);border-radius:8px;padding:14px}
+.alt.rec{outline:3px solid var(--acc)}
+.alt ul{list-style:none;padding-left:0;margin:.4em 0;font-size:15px}.alt li{margin-bottom:4px}
+.tag{font-size:13px;font-weight:600;color:var(--clay)}
+.two{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:28px}
+@media(max-width:960px){.two{grid-template-columns:minmax(0,1fr)}}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--mut)}
+td.n{text-align:right;white-space:nowrap}
+tr.t td{font-weight:600;border-top:2px solid var(--ink)}
+.sw{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px;vertical-align:-1px;border:1px solid #0002}
+.lab{font-size:13px;font-weight:600;padding:1px 6px;border-radius:3px;white-space:nowrap}
+.of{background:#d9ead3;color:#1f4d17}.inf{background:#dce7f3;color:#173a5e}.est{background:#fbe7c2;color:#6a4300}.ac{background:#f6d2c6;color:#7a2a12}
+.steps{display:grid;gap:10px}
+.step{display:grid;grid-template-columns:110px minmax(0,1fr);gap:14px;background:var(--card);border-radius:8px;padding:12px 14px}
+.step b{font-family:Archivo,sans-serif;font-size:18px;color:var(--clay)}
+@media(max-width:560px){.step{grid-template-columns:minmax(0,1fr)}}
+.warn{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media(max-width:760px){.warn{grid-template-columns:minmax(0,1fr)}}
+.warn div{border-left:4px solid var(--clay);padding:4px 0 4px 12px}
+.warn div.hi{border-color:#c1121f}
+.q{background:var(--band);color:#f6eee4}
+.q ol{padding-left:22px;max-width:80ch}.q li{margin-bottom:10px}
+.small{font-size:14px;color:var(--mut)}
+.scroll{overflow-x:auto}
+/* desenho */
+.rua{fill:#9a9088}.ruat{fill:#fff;font:600 13px Inter,sans-serif;text-anchor:middle}
+.lote{fill:none;stroke:#3b2a20;stroke-width:2.4;stroke-dasharray:14 5 3 5}
+.lotec{fill:none;stroke:#3b2a20;stroke-width:1.5;stroke-dasharray:10 4 2 4}
+.mata{fill:#6f9a5b;opacity:.55}.mat2{fill:#5e8a4c;opacity:.55}
+.verde{fill:#dcebc9}.arv{fill:#8fbf6f;stroke:#5e8a4c;stroke-width:1;opacity:.9}
+.prod{fill:#eef5e4;stroke:#7a9b5f;stroke-dasharray:4 3}.gal{fill:#e9d7b5;stroke:#8a6a3d}.min{fill:#c9a982;stroke:#8a6a3d}
+.cant{fill:none;stroke:#7a9b5f;stroke-width:5;stroke-linecap:round;opacity:.7}
+.agua{fill:#9ccbe3;stroke:#3d7fa3}.cerca{fill:none;stroke:#c1121f;stroke-width:1.4;stroke-dasharray:3 3}
+.ofi{fill:#d8c3a5;stroke:#6b5444}.cx{fill:#9ccbe3;stroke:#3d7fa3;stroke-width:2}
+.pav{fill:#d6d1cb}.seta{fill:none;stroke:#776d64;stroke-width:1.6}
+.cam{fill:none;stroke:#b85c38;stroke-width:2.5;stroke-dasharray:6 4}
+.patio{fill:#efe2c8;stroke:#b9a27c;stroke-dasharray:4 3}.deck{fill:#d9b98f;stroke:#9c7a52}
+.cas{stroke:#3b2a20;stroke-width:1.2}.room{stroke:#3b2a20;stroke-width:2.4;stroke-linejoin:miter}
+.gar{fill:#ece8e2;stroke:#3b2a20;stroke-width:1.4;stroke-dasharray:6 3}
+.car{fill:#fff;stroke:#776d64;stroke-width:1.4}
+.mov{fill:#fff;stroke:#8a7e74;stroke-width:1}.movh{fill:#fff;stroke:#b85c38;stroke-width:1.8}
+.ab{stroke:#4aa3c7;stroke-width:5;stroke-linecap:butt}
+.fos{fill:#cfc6bb;stroke:#6b5f55}.poco{fill:#9ccbe3;stroke:#173a5e;stroke-width:2}
+.dist{stroke:#c1121f;stroke-width:1.3;stroke-dasharray:5 4}
+.cm{fill:none;stroke:#b07a4f;stroke-width:1.3;opacity:.85}.cn{fill:none;stroke:#b07a4f;stroke-width:.7;stroke-dasharray:3 3;opacity:.7}
+.cl{fill:#8a5a32;font:600 11px Inter,sans-serif;text-anchor:middle;paint-order:stroke;stroke:#fff;stroke-width:3}
+.lb,.lbs,.lbb,.lbx,.lba,.lbm,.lbd,.lbr,.lbxr,.lbxv,.lbn,.lbe{font-family:Inter,sans-serif;fill:#221c17;text-anchor:middle}
+.lbb{font-weight:600;font-size:15px}.lbs{font-weight:600;font-size:12.5px}.lbx{font-size:11px}.lba{font-size:11px;fill:#5a4c40}
+.lbm{font-weight:600;font-size:13px;fill:#1f3d14}.lbd{font-size:12px;fill:#c1121f;font-weight:600}
+.lbr{font-size:12px;font-weight:600}.lbxr{font-size:11px;text-anchor:start}.lbxv{font-size:10px;text-anchor:end}
+.lbn{font-size:12px;font-weight:600;text-anchor:start;fill:#b85c38}.lbe{font-size:10px;text-anchor:end;fill:#6b5f55}
+.cota{font:600 12px Inter,sans-serif;fill:#3b2a20;text-anchor:middle}.cl2{stroke:#3b2a20;stroke-width:1}
+.nb{fill:#fff;stroke:#3b2a20}.na{fill:#3b2a20}.nt{font:800 13px Archivo,sans-serif;fill:#3b2a20;text-anchor:middle}
+.solo{fill:#e8dccb;stroke:#8a6a3d;stroke-width:2}.perfil2{fill:none;stroke:#776d64;stroke-width:1.4;stroke-dasharray:6 4}
+.rampa{stroke:#3b2a20;stroke-width:2.2}.tronco{stroke:#6b5444;stroke-width:2}
+.terr{fill:none;stroke:#7a9b5f;stroke-width:3}.patio2{fill:none;stroke:#8a6a3d;stroke-width:3}
+.laje{fill:#3b2a20}.deckc{fill:#9c7a52}.pil{stroke:#3b2a20;stroke-width:3}.gc{stroke:#3b2a20;stroke-width:1.6}
+.par{stroke:#3b2a20;stroke-width:3}.tel{stroke:#b85c38;stroke-width:4;stroke-linecap:round}.jan{fill:#4aa3c7}
+.ar{fill:none;stroke:#4aa3c7;stroke-width:1.6;stroke-dasharray:4 3}.niv{stroke:#b85c38;stroke-width:1;stroke-dasharray:2 3}
+.pes{fill:#3b2a20}.pesl{fill:none;stroke:#3b2a20;stroke-width:2}
+</style>
+</head>
+<body>
+
+<header class="band top"><div class="in hero">
+<div>
+<span class="draft">Estudo preliminar · sem valor de projeto legal ou executivo</span>
+<h1>Casa em H num nível só, apoiada em pilotis junto à mata</h1>
+<p>O lote cai cerca de 5 a 9 m da rua até o fundo. Para a casa ser toda térrea e sem escadas, o carro precisa chegar ao nível dela. A rampa de veículos desce pela divisa direita, que é a menos íngreme. A casa fica no fundo, num único piso (cota ≈ 864,80). Do lado de cima ela entra cerca de 0,8 m no terreno e, do lado da mata, fica sobre pilotis.</p>
+<p>O H nasceu do croqui de vocês. Ele separa a ala íntima da ala social e põe no meio o bloco do cuidado: quarto da idosa, banho acessível e escritório da Luiza. A barra do meio forma dois pátios, um de brincar, ao sol, e um mirante voltado para a mata.</p>
+<div class="figs">
+<div><b>211 m²</b><span>casa, sem garagem</span></div>
+<div><b>≈ 20%</b><span>rampa de veículos</span></div>
+<div><b>≈ 8 m</b><span>da suíte do casal ao leito da idosa</span></div>
+</div>
+<p class="small" style="color:#d9c9b8">Cotas lidas do print do Google Earth, com margem de 1 a 2 m. Nada aqui substitui o levantamento planialtimétrico.</p>
+</div>
+<div class="paper">{{impl}}</div>
+</div></header>
+
+<nav class="nav scroll">
+<a href="#terreno">Terreno</a><a href="#alternativas">Alternativas</a><a href="#planta">Planta e áreas</a><a href="#corte">Corte</a><a href="#cuidado">Rotina de cuidado</a><a href="#conforto">Conforto</a><a href="#etapas">Etapas</a><a href="#alertas">Alertas</a><a href="#perguntas">Perguntas</a>
+</nav>
+
+<section class="band" id="terreno"><div class="in">
+<h2>O que o terreno impõe</h2>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Dado</th><th>Valor adotado</th><th>Origem</th></tr></thead>
+<tbody>
+<tr><td>Dimensões</td><td>28,3 m de frente × 35,3 m de fundo ≈ 999 m²</td><td><span class="lab inf">Informado</span> croquis</td></tr>
+<tr><td>Orientação</td><td>Frente para nordeste (≈ 57°), fundo para oés-sudoeste. A divisa esquerda olha para o nor-noroeste e a direita para o su-sudeste.</td><td><span class="lab est">Estimado</span> pelo rumo do print (59°) e pelos cantos N/L/S/O do croqui</td></tr>
+<tr><td>Desnível</td><td>Divisa esquerda ≈ 870,7 → 861,1 (~27%). Divisa direita ≈ 868,6 → 863,2 (~15%). O ponto mais baixo é o canto inferior esquerdo.</td><td><span class="lab est">Estimado</span> curvas 864/866/868 do Google Earth</td></tr>
+<tr><td>Mata nativa</td><td>Faixa no fundo; neste estudo, a partir de 31,8 m da rua</td><td><span class="lab ac">A confirmar</span> limite real em campo</td></tr>
+<tr><td>Poço caipira</td><td>Canto inferior direito</td><td><span class="lab inf">Informado</span> croquis</td></tr>
+<tr><td>Lei de uso do solo</td><td>Zona, recuos, taxa de ocupação e permeabilidade de Piracaia. Possível APA do Sistema Cantareira (Lei estadual 10.111/1998).</td><td><span class="lab ac">A confirmar</span></td></tr>
+<tr><td>Família</td><td>Casal, 2 crianças pequenas e idosa acamada. Luiza trabalha em casa em tempo integral. Asma (Luiza) e rinite (Luiza e Petrus).</td><td><span class="lab inf">Informado</span> briefing</td></tr>
+</tbody></table></div>
+<p class="small">A conta antes do desenho: o programa do briefing soma cerca de 145 m² úteis, ou 175 a 210 m² construídos com paredes e circulação larga para cadeira e leito. A casa de 7 × 12 m do croqui (84 m²) não comporta suíte, quarto das crianças, quarto acessível, escritório, sala para 8 e piano. Daí a planta em H com cerca de 211 m², feita em etapas.</p>
+</div></section>
+
+<section class="band" id="alternativas" style="background:var(--card)"><div class="in">
+<h2>Três partidos, um recomendado</h2>
+<div class="alts">
+<div class="alt"><div class="paper">{{altA}}</div><h3>A · Barra na curva de nível</h3>
+<p class="small">Um volume de 22,4 × 8,6 m paralelo às curvas, com galeria ao nordeste.</p>
+<ul><li>+ É o que menos mexe na terra: o terreno varia ≈ 2 m sob a casa, contra ≈ 3 m no H.</li><li>+ Todos os cômodos têm sol da manhã e vista da mata.</li><li>− Corredor de 20 m: noites de cuidado e crianças longe.</li><li>− Tem só duas fachadas e nenhum pátio protegido.</li></ul>
+<p class="tag">Serve se a verba for o limite principal.</p></div>
+<div class="alt rec"><div class="paper">{{altB}}</div><h3>B · H com dois pátios (recomendado)</h3>
+<p class="small">Duas alas de 6,4 × 12 m ligadas pelo bloco do cuidado, de 9,6 × 6 m.</p>
+<ul><li>+ O cuidado fica no centro, a ≈ 8 m da suíte e a ≈ 6 m da cozinha.</li><li>+ Pátio de brincar e pátio-mirante vigiados da cozinha.</li><li>+ Quase todo cômodo tem 2 ou 3 fachadas, para ventilação cruzada.</li><li>+ Cada ala é uma etapa de obra.</li><li>− Mais fachada e telhado, ≈ 15% a mais que um volume compacto.</li><li>− Pilotis de até ≈ 2,7 m no canto da mata.</li></ul>
+<p class="tag">Atende melhor o briefing: cuidado, vigilância, ventilação e etapas.</p></div>
+<div class="alt"><div class="paper">{{altC}}</div><h3>C · Pavilhões em degraus</h3>
+<p class="small">Três blocos em níveis diferentes, ligados por passarelas em rampa de 5%.</p>
+<ul><li>+ Cada pavilhão acompanha o terreno, com menos pilotis.</li><li>+ Muito modular.</li><li>− A idosa passaria por rampas e por fora, na chuva e à noite.</li><li>− Mais cobertura, mais caminhos e mais custo por m².</li></ul>
+<p class="tag">Descartado pela rotina de cuidado.</p></div>
+</div>
+</div></section>
+
+<section class="band" id="planta"><div class="in">
+<h2>Planta esquemática do partido B</h2>
+<div class="paper">{{planta}}</div>
+<p class="small">Medidas pelos eixos das paredes, em metros. As linhas azuis indicam as aberturas principais.</p>
+<div class="two" style="margin-top:20px">
+<div class="scroll"><table class="stack">
+<thead><tr><th>Ambiente</th><th>Setor</th><th style="text-align:right">Área</th></tr></thead>
+<tbody>{{tab}}</tbody></table></div>
+<div>
+<h3>Áreas externas e do lote</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Item</th><th style="text-align:right">m²</th></tr></thead><tbody>{{ext}}</tbody></table></div>
+<p class="small" style="margin-top:10px">Projeção coberta, somando casa, garagem, oficina, galinheiro e todos os decks cobertos: ≈ 373 m², ou 37% do lote. Área permeável estimada: ≈ 60%, com a rampa em faixas de concreto e grama. Os dois números ainda precisam ser conferidos com a taxa de ocupação e a permeabilidade de Piracaia.</p>
+</div></div>
+</div></section>
+
+<section class="band" id="corte" style="background:var(--card)"><div class="in">
+<h2>Corte: um piso, terreno quase intacto</h2>
+<div class="paper">{{corte}}</div>
+<p>O piso fica a 864,80. Na face de cima, o pátio de brincar é rebaixado cerca de 0,8 m, com um arrimo baixo de pedra e dreno. Na face da mata, a casa e o deck ficam sobre pilotis de 1 a 2,7 m. O vão embaixo serve de porão técnico, para cisterna, bombas e depósito. O ar circula sob o piso e afasta a umidade do solo, ponto importante pela asma e pela rinite.</p>
+<p>A cobertura segue o croqui de vocês: dois planos desencontrados de telha sanduíche, com uma faixa de janelas altas entre eles. Essa faixa ilumina e ventila o miolo do H (galeria, banho acessível, closet) e deixa sair o ar quente.</p>
+</div></section>
+
+<section class="band" id="cuidado"><div class="in">
+<h2>A rotina de cuidado decide a planta</h2>
+<div class="warn">
+<div><h3>Noite</h3><p>Da suíte do casal ao leito da idosa são ≈ 8 m, num percurso plano por circulação de 1,60 m. As crianças dormem na mesma ala que os pais.</p></div>
+<div><h3>Dia e trabalho</h3><p>O escritório da Luiza é vizinho do quarto da idosa, com visor ou porta de correr entre os dois. Da mesa ela vê o pátio-mirante, e da cozinha se veem a galeria e os dois pátios.</p></div>
+<div><h3>Saídas e emergência</h3><p>A porta balcão de 1,60 m deixa o leito passar. Pelo deck coberto, o caminho até o carro ou a ambulância é plano: ≈ 15 m. Por dentro, pela entrada sob a garagem, são ≈ 13 m. A vaga tem faixa lateral de 1,20 m para a transferência.</p></div>
+<div><h3>Banho e insumos</h3><p>O banho acessível tem círculo de giro de 1,50 m, box sem degrau e barras, segundo a NBR 9050. A rouparia de insumos fica dentro do quarto. A lavanderia está a ≈ 10 m, na ponta social, junto da garagem: entram as compras e sai o lixo.</p></div>
+<div><h3>Convívio</h3><p>Uma porta de correr larga entre o quarto e o jantar permitiria que a idosa participasse de refeições e visitas. É decisão da família, porque troca privacidade e silêncio por companhia.</p></div>
+<div><h3>Visitas</h3><p>As visitas usam o lavabo da ala social e não passam pela área íntima, coisa frequente pelo briefing (filmes, sobrinhos, 6 a 8 à mesa).</p></div>
+</div>
+</div></section>
+
+<section class="band" id="conforto" style="background:var(--card)"><div class="in">
+<h2>Sol, vento e umidade, fachada por fachada</h2>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Fachada</th><th>O que recebe</th><th>Proposta</th></tr></thead>
+<tbody>
+<tr><td>Nordeste (pátio de brincar, cozinha, quarto das crianças)</td><td>Sol da manhã o ano todo e sol do meio-dia no inverno</td><td>Janelas grandes com beiral de 0,8 a 1,0 m, que deixa entrar o sol baixo do inverno e corta o do verão. Pomar de porte baixo na rua para não sombrear a horta.</td></tr>
+<tr><td>Oés-sudoeste (mata, suíte, estar, deck)</td><td>Sol baixo e quente nas tardes de verão</td><td>A mata e a varanda coberta do deck sombreiam. Vista ampla para a contemplação.</td></tr>
+<tr><td>Nor-noroeste (lateral da ala íntima)</td><td>Sol da tarde, bem-vindo no inverno e quente no verão</td><td>Beiral e árvores caducifólias nativas (espécies a escolher com agrônomo ou paisagista).</td></tr>
+<tr><td>Su-sudeste (garagem)</td><td>Pouco sol</td><td>A garagem e o serviço protegem a ala social.</td></tr>
+</tbody></table></div>
+<p style="margin-top:14px">O fundo do lote, junto à mata, é a parte mais fria e úmida, porque o ar frio desce a encosta e se acumula ali. Isso pesa pela asma e pela rinite. Por isso: piso elevado e ventilado com isolamento térmico, quartos com sol nordeste, ventilação cruzada e exaustão nos banhos. Também vale evitar lareira ou fogão a lenha. O galinheiro fica a ≥ 8 m da casa, e a oficina a ≈ 7 m da cozinha, com coleta de pó. O clima local (altitude ≈ 860 m, inverno frio) e o vento predominante estão <span class="lab ac">A confirmar</span> com dados do INMET.</p>
+<p>Materiais escolhidos no briefing e que cabem no partido: madeira escura nos pilotis, no deck e nos forros; vidro e serralharia nas portas balcão; ladrilho nas áreas molhadas e na cozinha, fácil de limpar, o que conta para alérgicos. Formas arredondadas cabem no tanque e nos canteiros.</p>
+</div></section>
+
+<section class="band" id="etapas"><div class="in">
+<h2>Obra em três etapas, sem refazer nada</h2>
+<p>A estrutura segue uma malha modular de 3,20 m sobre pilotis. Cada etapa encaixa na anterior com as ligações já previstas.</p>
+<div class="steps">
+<div class="step"><b>Etapa 1</b><div><strong>Mudar com segurança.</strong> Levantamento e sondagem; rampa, água, esgoto e energia; ala íntima, bloco do cuidado, cozinha com jantar e serviço; cobertura simples para o carro. O jantar funciona como sala no começo. Dá ≈ 186 m².</div></div>
+<div class="step"><b>Etapa 2</b><div><strong>Completar a casa.</strong> Estar com piano, deck-varanda, pátio-mirante e garagem coberta definitiva com faixa de embarque.</div></div>
+<div class="step"><b>Etapa 3</b><div><strong>Produzir e criar.</strong> Oficina de marcenaria, sistema integrado (galinheiro, minhocário, horta em terraços, tanque de tilápia) e pomar. Se quiserem colher antes, a horta e o pomar podem ser antecipados, porque custam pouco e demoram a produzir.</div></div>
+</div>
+</div></section>
+
+<section class="band" id="alertas" style="background:var(--card)"><div class="in">
+<h2>Alertas antes de seguir</h2>
+<div class="warn">
+<div class="hi"><h3>Poço e esgoto</h3><p>No croqui de vocês, a fossa fica acima do poço e a ≈ 13 m dele. A NBR 7229/1993 pede 15 m entre o tanque séptico e um poço freático, e o esgoto infiltrado escorre encosta abaixo, na direção do poço. Aqui o esgoto foi para o canto inferior esquerdo: ≈ 22 m do poço e mais baixo que ele. Antes de usar a água para beber, ela precisa de análise de potabilidade (Portaria GM/MS 888/2021). A infiltração se dimensiona com teste de percolação (NBR 13969/1997).</p></div>
+<div class="hi"><h3>Mata e possível curso d'água</h3><p>Cortar vegetação nativa de Mata Atlântica depende de autorização da CETESB (Lei 11.428/2006). Se houver córrego ou nascente abaixo da mata, a APP do Código Florestal (Lei 12.651/2012) pode entrar no lote e empurrar a casa para cima. Isso muda tudo.</p></div>
+<div><h3>Rampa de ≈ 20%</h3><p>É o limite do confortável. Precisa de concreto ranhurado, trechos de concordância no topo e na base, e uma grelha transversal antes da garagem para a água da rua não entrar. Se o levantamento der mais de 20%, sobe-se o piso da casa em 0,3 m. A rampa cai para ≈ 18%, e o pilotis máximo passa a ≈ 3 m.</p></div>
+<div><h3>Garagem em fila na divisa</h3><p>Ela cabe porque o lote tem 28,3 m de frente. Os custos: um carro bloqueia o outro, e a saída é de ré, subindo ≈ 20 m. Se Piracaia exigir recuo lateral, a garagem sai da divisa e a casa perde cerca de 2 m de largura.</p></div>
+<div><h3>Tanque de peixes e crianças pequenas</h3><p>É risco de afogamento. O tanque precisa de cerca com pelo menos 1,20 m e portão com trava, ou borda elevada com tela. A tilápia é espécie exótica: nunca soltar em curso d'água, e verificar as regras da APA.</p></div>
+<div><h3>Estrutura e contenção</h3><p>Há cortes de até ≈ 0,8 m na face superior e pilotis de até ≈ 2,7 m. Fundação e arrimos dependem de sondagem SPT e de engenheiro. O deck precisa de guarda-corpo de 1,10 m (NBR 14718).</p></div>
+</div>
+</div></section>
+
+<section class="band q" id="perguntas"><div class="in">
+<h2>Quatro respostas destravam o próximo passo</h2>
+<ol>
+<li>Há córrego ou nascente abaixo da mata? Até onde a mata entra no lote?</li>
+<li>Qual a zona do lote em Piracaia e quais os recuos, em especial o lateral? O lote está dentro da APA do Sistema Cantareira?</li>
+<li>Há rede de água, esgoto e energia na rua? O poço já existe, e para que será usado?</li>
+<li>O que é exatamente o “sistema Embrapa”: a mandala integrada com galinheiro no centro, ou a fossa séptica biodigestora? A família aceita garagem em fila?</li>
+</ol>
+<p class="small" style="color:#d9c9b8">Estudo preliminar para discussão. A responsabilidade técnica é do arquiteto habilitado (RRT), e a aprovação é da Prefeitura de Piracaia e dos órgãos ambientais.</p>
+</div></section>
+
+</body>
+</html>
