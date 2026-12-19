@@ -12,6 +12,13 @@
 - Ala íntima | bloco do cuidado (quarto da idosa, banho acessível, escritório) | ala social. Pátio de brincar no alto e pátio-mirante junto à mata.
 - Casa com ≈ 211 m², garagem com 42 m², obra em 3 etapas.
 
+## Versão 2 — H articulado (`02-estudo/estudo-preliminar-v2-articulado.html`)
+
+- A diagonal do croqui (casa inteira girada ~20°) foi avaliada e descartada: o desnível sob a casa sobe de 3,1 para 4,5 m, os pilotis para ≈ 3,3 m e a rampa para ≈ 25% (Estimado).
+- Adotado: só a ala social girada 8°, acompanhando a curva 864. Desnível sob a casa de 3,0 m. Casa com 205,8 m².
+- Passeio em serpentina de ≈ 82 m, com 5,6% de inclinação média (acessível com acompanhante), organizando pomar → galinheiro → horta → tanque → oficina.
+- Pontos em aberto: oficina a ≈ 5,7 m da cozinha; ala íntima a 1,50 m da divisa; mandala circular ou canteiros em nível.
+
 ## Pendências
 
 1. Levantamento planialtimétrico cadastral (as curvas atuais vêm do Google Earth).
